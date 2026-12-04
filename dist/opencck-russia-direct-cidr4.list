@@ -1,7 +1,7 @@
 # NAME: OpenCCK Russia Direct cidr4
 # FORMAT: Shadowrocket RULE-SET
 # SOURCE: https://russia.iplist.opencck.org/?format=text&data=cidr4
-# TOTAL: 1343
+# TOTAL: 1345
 IP-CIDR,1.0.0.1/32,no-resolve
 IP-CIDR,2.16.0.0/13,no-resolve
 IP-CIDR,2.56.240.0/23,no-resolve
@@ -132,6 +132,7 @@ IP-CIDR,23.105.224.0/19,no-resolve
 IP-CIDR,23.111.192.0/19,no-resolve
 IP-CIDR,23.193.0.0/16,no-resolve
 IP-CIDR,23.195.0.0/16,no-resolve
+IP-CIDR,23.199.0.0/16,no-resolve
 IP-CIDR,23.200.0.0/13,no-resolve
 IP-CIDR,23.211.0.0/16,no-resolve
 IP-CIDR,23.212.0.0/15,no-resolve
@@ -1341,6 +1342,7 @@ IP-CIDR,217.107.64.0/18,no-resolve
 IP-CIDR,217.117.85.0/24,no-resolve
 IP-CIDR,217.118.68.0/22,no-resolve
 IP-CIDR,217.118.80.0/21,no-resolve
+IP-CIDR,217.168.244.0/24,no-resolve
 IP-CIDR,217.172.25.0/24,no-resolve
 IP-CIDR,217.175.128.0/19,no-resolve
 IP-CIDR,217.195.219.0/24,no-resolve
