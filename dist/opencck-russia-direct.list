@@ -3,7 +3,7 @@
 # SOURCE: https://russia.iplist.opencck.org/?format=text&data=domains&wildcard=1
 # SOURCE: https://russia.iplist.opencck.org/?format=text&data=cidr4
 # SOURCE: https://russia.iplist.opencck.org/?format=text&data=cidr6
-# TOTAL: 1646
+# TOTAL: 1648
 DOMAIN-SUFFIX,2gis.com
 DOMAIN-SUFFIX,2gis.ru
 DOMAIN-SUFFIX,5ka.ru
@@ -572,6 +572,7 @@ IP-CIDR,62.217.177.0/24,no-resolve
 IP-CIDR,64.29.17.3/32,no-resolve
 IP-CIDR,64.29.17.67/32,no-resolve
 IP-CIDR,64.29.17.195/32,no-resolve
+IP-CIDR,64.120.0.0/18,no-resolve
 IP-CIDR,64.233.161.121/32,no-resolve
 IP-CIDR,64.233.162.121/32,no-resolve
 IP-CIDR,64.233.163.121/32,no-resolve
@@ -679,6 +680,7 @@ IP-CIDR,81.163.27.122/32,no-resolve
 IP-CIDR,81.176.0.0/16,no-resolve
 IP-CIDR,81.177.135.0/24,no-resolve
 IP-CIDR,81.177.136.0/24,no-resolve
+IP-CIDR,81.177.223.0/24,no-resolve
 IP-CIDR,81.200.147.0/24,no-resolve
 IP-CIDR,81.222.126.0/23,no-resolve
 IP-CIDR,82.97.207.0/24,no-resolve
