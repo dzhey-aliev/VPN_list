@@ -3,7 +3,7 @@
 # SOURCE: https://iplist.opencck.org/?format=text&data=domains&wildcard=1&site=youtube.com&site=aistudio.google.com&site=chatgpt.com&site=claude.ai&site=telegram.org&site=whatsapp.com&site=grok.com&site=instagram.com
 # SOURCE: https://iplist.opencck.org/?format=text&data=cidr4&site=youtube.com&site=aistudio.google.com&site=chatgpt.com&site=claude.ai&site=telegram.org&site=whatsapp.com&site=grok.com&site=instagram.com
 # SOURCE: https://iplist.opencck.org/?format=text&data=cidr6&site=youtube.com&site=aistudio.google.com&site=chatgpt.com&site=claude.ai&site=telegram.org&site=whatsapp.com&site=grok.com&site=instagram.com
-# TOTAL: 2422
+# TOTAL: 2421
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,cdn-telegram.org
@@ -349,6 +349,7 @@ IP-CIDR,18.199.117.139/32,no-resolve
 IP-CIDR,18.204.0.0/16,no-resolve
 IP-CIDR,18.205.64.50/32,no-resolve
 IP-CIDR,18.205.209.28/32,no-resolve
+IP-CIDR,18.206.84.140/32,no-resolve
 IP-CIDR,18.207.90.143/32,no-resolve
 IP-CIDR,18.207.185.169/32,no-resolve
 IP-CIDR,18.208.0.0/14,no-resolve
@@ -581,9 +582,7 @@ IP-CIDR,52.222.0.0/16,no-resolve
 IP-CIDR,54.64.0.0/11,no-resolve
 IP-CIDR,54.144.0.0/14,no-resolve
 IP-CIDR,54.151.0.0/16,no-resolve
-IP-CIDR,54.152.130.11/32,no-resolve
-IP-CIDR,54.152.141.183/32,no-resolve
-IP-CIDR,54.152.207.139/32,no-resolve
+IP-CIDR,54.152.0.0/16,no-resolve
 IP-CIDR,54.153.25.81/32,no-resolve
 IP-CIDR,54.156.0.0/16,no-resolve
 IP-CIDR,54.157.104.57/32,no-resolve
