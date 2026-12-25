@@ -1,7 +1,7 @@
 # NAME: OpenCCK Selected Services Proxy cidr4
 # FORMAT: Shadowrocket RULE-SET
 # SOURCE: https://iplist.opencck.org/?format=text&data=cidr4&site=youtube.com&site=aistudio.google.com&site=chatgpt.com&site=claude.ai&site=telegram.org&site=whatsapp.com&site=grok.com&site=instagram.com
-# TOTAL: 1484
+# TOTAL: 1485
 IP-CIDR,1.9.0.0/16,no-resolve
 IP-CIDR,1.37.0.0/16,no-resolve
 IP-CIDR,1.38.0.0/16,no-resolve
@@ -83,6 +83,7 @@ IP-CIDR,18.172.0.0/15,no-resolve
 IP-CIDR,18.184.0.0/16,no-resolve
 IP-CIDR,18.185.199.31/32,no-resolve
 IP-CIDR,18.193.171.24/32,no-resolve
+IP-CIDR,18.193.225.140/32,no-resolve
 IP-CIDR,18.194.24.212/32,no-resolve
 IP-CIDR,18.196.140.39/32,no-resolve
 IP-CIDR,18.197.0.0/16,no-resolve
